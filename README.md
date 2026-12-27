@@ -11,6 +11,7 @@ I like turning data and models into things that work end to end: from the maths 
 |---------|-----------|-------|
 | [**Mask-based anomaly segmentation for road scenes**](https://github.com/mouvzee/MaskArchitectureAnomaly_Project2026) | Compares a pixel-based network (ERFNet) with a mask-based Vision Transformer (EoMT) for detecting unknown objects on the road. A three-stage fine-tuning from COCO to Cityscapes lifts mIoU from 55.1% to 78.8%, and RbA reaches 87.4% AUPRC on Fishyscapes Static. | `Python` `PyTorch` `Lightning` `ViT / DINOv2` |
 | [**Credit card default prediction**](https://github.com/mouvzee/credit-card-default-prediction) | Leak-free scikit-learn pipeline on an imbalanced dataset, with grid search over four models and threshold tuning. The Random Forest reaches 0.713 Macro F1 on the public leaderboard. | `Python` `scikit-learn` `pandas` |
+| **Patent landscape for precision agriculture** | Patent analytics for a leading agricultural-machinery company: a landscape of about 17,000 precision-agriculture patent families, portfolio scoring of the main players and a recommendation on which partner to pilot with. | `Python` `SQL` `BigQuery` `PATSTAT` |
 
 ## 🏛️ Bachelor's projects
 
